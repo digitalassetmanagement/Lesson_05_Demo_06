@@ -1,0 +1,6 @@
+attack_mitigation_id,attack_mitigation_name,d3_id
+M1038,Execution Prevention,D3-EALW
+M1042,Disable or Remove Feature or Program,D3-EALW
+M1037,Filter Network Traffic,D3-NETF
+M1030,Network Segmentation,D3-NETF
+M1028,Operating System Configuration,D3-FIM

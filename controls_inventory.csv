@@ -1,0 +1,6 @@
+control_name,vendor,owner,scope,attack_mitigation_id,notes
+EDR Policy - App Allowlisting,VendorX,SecOps,Windows Endpoints,M1038,Only trusted apps can run
+Firewall - East/West,VendorY,NetSec,Data Center,M1037,Blocks lateral movement traffic
+Sysmon + FIM Rules,Internal,SecOps,Servers,M1028,Alerts on critical file changes
+Secure DNS Resolver,VendorZ,NetSec,Endpoints,M1037,Enforces DNS policy
+Application Control - Legacy,VendorX,SecOps,Shared Servers,M1042,Removes/disables risky binaries

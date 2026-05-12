@@ -1,0 +1,5 @@
+d3_id,d3_technique,d3_category,description,data_hint
+D3-EALW,Executable Allowlisting,Execution Isolation,Allow only trusted programs to run,Endpoint.Processes (CIM)
+D3-NETF,Network Traffic Filtering,Network Isolation,Block or allow network traffic by policy,Network_Traffic (CIM)
+D3-FIM,File Integrity Monitoring,Platform Monitoring,Detect important file changes,Endpoint.FileSystem (CIM)
+D3-DNSALW,DNS Allowlisting,Network Isolation,Allow only approved DNS domains,Network_Resolution (CIM)
